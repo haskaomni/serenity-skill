@@ -1,0 +1,42 @@
+name: Bug Report
+description: Report a broken link, validator issue, installer bug, or skill defect.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue with **Serenity Skills**! Please avoid sharing API keys, personal emails, or private account data.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area
+      options:
+        - Skill prompt / framework
+        - Installer script (scripts/install.sh)
+        - Validator (scripts/validate_skills.py)
+        - Documentation / README
+        - CI workflow
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: skill_name
+    attributes:
+      label: Related Skill (if applicable)
+      placeholder: e.g., serenity-alpha, buy-side-equity-research-memo
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Issue
+      description: What happened, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      description: Provide commands, prompts, or environment details (OS, agent client, Python/Bash version).
+      placeholder: |
+        1. Run ...
+        2. Observe ...

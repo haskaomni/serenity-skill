@@ -1,0 +1,35 @@
+name: Skill Proposal
+description: Propose a new investment research framework skill or a major enhancement.
+title: "[Skill]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose a new reusable, falsifiable Agent Skill for **Serenity Skills**. Please check `README.md` first to avoid overlapping with an existing framework.
+  - type: input
+    id: name
+    attributes:
+      label: Proposed Skill Name (kebab-case)
+      placeholder: e.g., earnings-call-delta-scanner
+    validations:
+      required: true
+  - type: textarea
+    id: core_question
+    attributes:
+      label: Core Investment Question
+      description: What single decision-useful question does this framework answer?
+    validations:
+      required: true
+  - type: textarea
+    id: inputs_outputs
+    attributes:
+      label: Required Inputs & Expected Outputs
+      description: Describe data sources (e.g., SEC filings, market data), scoring/rubric, falsification conditions, and Mermaid views.
+    validations:
+      required: true
+  - type: textarea
+    id: overlap
+    attributes:
+      label: Relationship to Existing Skills
+      description: How does this complement or compose with the existing six frameworks?
